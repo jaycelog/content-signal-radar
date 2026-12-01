@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T08:34:12.786Z",
+  "generatedAt": "2026-12-01T16:11:45.220Z",
   "stats": {
     "podcastEpisodes": 0,
     "xBuilders": 25,
     "totalTweets": 0,
     "blogPosts": 0,
-    "highSignalCount": 0,
+    "highSignalCount": 2,
     "autoResolvedCount": 0,
     "feedGeneratedAt": "2026-06-17T10:51:52.774Z",
     "rawCounts": {
@@ -18,7 +18,38 @@
       "jike_post": 0
     },
     "demotedCounts": {},
-    "highSignalCounts": {}
+    "highSignalCounts": {
+      "jike_post": 2
+    }
   },
-  "signals": []
+  "signals": [
+    {
+      "id": "https://m.okjike.com/reposts/6b0e4f3938389f59939c0702",
+      "source": "podcast",
+      "sourceName": "歸藏",
+      "handle": "歸藏",
+      "title": "转发了: 这么一搞，我又想更新我的 CodePilot 了，感觉这个还是有需求啊",
+      "url": "https://m.okjike.com/reposts/6b0e4f3938389f59939c0702",
+      "summary": "这么一搞，我又想更新我的 CodePilot 了，感觉这个还是有需求啊&lt;br&gt;&lt;br&gt;&lt;div class=&quot;rsshub-quote&quot;&gt;转发 &lt;a href=&quot;https://m.okjike.com/users/0ae2afa7-9b10-4b3a-ab7e-15fbf847038d&quot; target=&quot;_blank&quot;&gt;@歸藏&lt;/a&gt;: 谷歌终于明确了 Antigravity 在其他 agent 上的调用限制！&lt;br&gt;&...",
+      "score": 88,
+      "publishedAt": "Tue, 01 Dec 2026 04:38:17 GMT",
+      "topic": "product_signal",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "id": "https://m.okjike.com/originalPosts/6b0e492f3ce945612e47bf55",
+      "source": "podcast",
+      "sourceName": "歸藏",
+      "handle": "歸藏",
+      "title": "发布了: 谷歌终于明确了 Antigravity 在其他 agent 上的调用限制！ 这下可以爽用了，我总结了一下哪些能做，哪些不行 唯一的底线就是不能绕过 AGY harness 或者...",
+      "url": "https://m.okjike.com/originalPosts/6b0e492f3ce945612e47bf55",
+      "summary": "谷歌终于明确了 Antigravity 在其他 agent 上的调用限制！&lt;br&gt;&lt;br&gt;这下可以爽用了，我总结了一下哪些能做，哪些不行&lt;br&gt;&lt;br&gt;唯一的底线就是不能绕过 AGY harness 或者是 Antigravity 的 runtime。&lt;br&gt;&lt;br&gt;可以做的事情：&lt;br&gt;&lt;br&gt;1. 这就代表着我们可以套壳 Antigravity（也就是 AGY）harness 做第三方的 UI；&lt;br&gt;&lt;br&gt;2. 可以被其他框架...",
+      "score": 88,
+      "publishedAt": "Tue, 01 Dec 2026 04:12:31 GMT",
+      "topic": "product_signal",
+      "needsReview": false,
+      "reviewNote": null
+    }
+  ]
 }
